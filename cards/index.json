@@ -1,0 +1,345 @@
+{
+"v": 1,
+"cards": [
+{
+"id": "t1",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t2",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t3",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t4",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t5",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t6",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "t7",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n01",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n02",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n03",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n04",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n05",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n06",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n07",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n08",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n09",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n10",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n11",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n12",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n13",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n14",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n15",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n16",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n17",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n18",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n19",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "n20",
+"group": "trivia",
+"T": 15.0
+},
+{
+"id": "c01",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c02",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c03",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c04",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c05",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c06",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c07",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c08",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c09",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c10",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c11",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c12",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c13",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c14",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c15",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c16",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c17",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c18",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c19",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "c20",
+"group": "cafe",
+"T": 12.0
+},
+{
+"id": "b01",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b02",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b03",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b04",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b05",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b06",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b07",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b08",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b09",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "b10",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w01",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w02",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w03",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w04",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w05",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w06",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w07",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w08",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w09",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w10",
+"group": "bakeside",
+"T": 12.0
+},
+{
+"id": "w11",
+"group": "bakeside",
+"T": 12.0
+}
+]
+}
