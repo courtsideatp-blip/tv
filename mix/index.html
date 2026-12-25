@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bowlin Screen Hub + animated cards</title>
+<style>
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden}
+iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0;opacity:0;-webkit-transition:opacity .6s;transition:opacity .6s}
+iframe.on{opacity:1}
+</style></head><body>
+<iframe id="hub" allow="autoplay; fullscreen"></iframe>
+<iframe id="cards"></iframe>
+<script>
+// Takes turns: the normal Screen Hub for a while, then the animated cards, then back.
+// Only one of the two is loaded at a time (the other is emptied) to keep the TV's memory low.
+// ?tv=N  ?hub=<Screen Hub exec link>  ?c=seconds of cards (180)  ?h=seconds of Screen Hub (120)  ?g=card groups
+(function () {
+  var q = {};
+  location.search.replace(/[?&]([^=&]+)=([^&]*)/g, function (m, k, v) { q[k] = decodeURIComponent(v); });
+  var LIVE = 'https://script.google.com/macros/s/AKfycbya5FhQSbVVBxxE0yNQshoTndXFPUswPVWD5kLN786RKysTINXN1Zn_DAPVqJpejKox6w/exec';
+  var tv = parseInt(q.tv || '0', 10);
+  var hubUrl = (q.hub || LIVE) + '?tv=' + tv;
+  var cardsUrl = location.href.replace(/mix\/.*$/, 'cards/play.html') + (q.g ? '?g=' + encodeURIComponent(q.g) : '');
+  var C = (parseInt(q.c, 10) || 180) * 1000, H = (parseInt(q.h, 10) || 120) * 1000, PRE = 8000;
+  var hub = document.getElementById('hub'), cards = document.getElementById('cards');
+  function show(on, off) {
+    on.className = 'on'; off.className = '';
+    setTimeout(function () { off.src = 'about:blank'; }, 900);
+  }
+  function hubTurn() {
+    hub.src = hubUrl;
+    setTimeout(function () { show(hub, cards); }, PRE);
+    setTimeout(cardTurn, PRE + H);
+  }
+  function cardTurn() {
+    cards.src = cardsUrl;
+    setTimeout(function () { show(cards, hub); }, 3000);
+    setTimeout(hubTurn, 3000 + C - PRE);
+  }
+  if (q.start === 'hub') hubTurn(); else cardTurn();
+})();
+</script></body></html>
